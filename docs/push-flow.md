@@ -50,6 +50,6 @@ Using a simulated environment makes it possible to explore the structure and beh
 
 ## Why this flow matters
 
-The push flow shows why an integration boundary can be useful. Instead of letting the source application communicate directly with a clinical system, the boundary provides a controlled place for validation, transformation intent and standards-oriented exchange.
+The push flow shows why a boundary is useful on inbound exchange. It keeps the source application focused on its own responsibility while giving one place for exchange preparation and control.
 
-This makes the architecture easier to reason about and reduces coupling between systems.
+That separation makes the architecture easier to reason about and reduces tight dependencies between systems.

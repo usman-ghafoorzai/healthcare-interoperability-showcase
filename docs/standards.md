@@ -23,11 +23,9 @@ In the actual project, this helped separate two questions:
 
 ## What I learned from using standards
 
-One thing I learned is that standards are not just something added at the end of a project. They influence the architecture quite early, because they affect how data should be shaped, validated and understood.
+Using standards changed my design thinking early in the project. Instead of only asking how to move data, I had to ask how information should keep meaning across system boundaries.
 
-I also learned that using standards does not automatically make an integration good. The system still needs clear boundaries, good validation, understandable data flow, and careful decisions about what each component should be responsible for.
-
-The most useful part was that the standards gave the PoC a common language. Instead of inventing a completely custom model for everything, the project could be discussed in terms that are closer to how healthcare interoperability is usually approached.
+I also learned that standards do not replace architecture judgment. They are most useful when responsibilities, boundary behavior and validation intent are clear.
 
 ## Role of the integration boundary
 

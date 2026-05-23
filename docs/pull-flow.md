@@ -50,8 +50,6 @@ Using a simulated environment makes it possible to explore retrieval behavior wi
 
 ## Why this flow matters
 
-The pull flow shows how an integration boundary can support controlled access to selected clinical context.
+The pull flow shows how a boundary can support controlled retrieval without coupling the consumer to the internal structure of the simulated EHR environment.
 
-Instead of exposing the consumer application directly to the internal structure of the simulated EHR environment, the boundary provides a clearer place for retrieval, preparation and validation concerns.
-
-This makes the architecture easier to reason about and helps keep the consumer application independent from healthcare-specific implementation details.
+Keeping retrieval and preparation in one layer makes the outbound path easier to understand and helps the consumer remain independent.

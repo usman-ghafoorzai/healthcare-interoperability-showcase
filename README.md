@@ -58,12 +58,4 @@ It is a sanitized portfolio showcase of concepts, tradeoffs and learning outcome
 
 ## What I learned
 
-This project gave me practical experience with designing an integration boundary between systems that do not share the same data model or responsibility. A key lesson was that the boundary should not just forward data, but also make the exchange understandable, limited and easier to validate.
-
-I also learned how healthcare interoperability standards can be used as architectural tools, not just data formats. Working with FHIR/openEHR-based concepts made it clearer how clinical information needs both technical structure and domain meaning to be useful across systems.
-
-Another important lesson was the value of synthetic data and simulated environments. They made it possible to test integration ideas, error handling and data flow without exposing real patient data or depending on production systems.
-
-The project also highlighted the difference between a local proof-of-concept and a production healthcare integration. Authentication, authorization, auditability, configuration management, operational security and governance need to be designed much more rigorously before a concept like this could move beyond a simulated environment.
-
-Finally, preparing this public showcase made the publication boundary itself part of the engineering work. I had to separate what I learned technically from what must remain private, and describe the architecture without exposing confidential implementation details.
+This project taught me to treat interoperability as an architecture problem before a coding problem. The most valuable decision was keeping a clear integration boundary so each system could stay focused on its own responsibility while still exchanging meaningful synthetic clinical context. Working in a local proof-of-concept also made scope discipline feel real: prove the concept, document limits honestly, and avoid presenting it as production-ready.
