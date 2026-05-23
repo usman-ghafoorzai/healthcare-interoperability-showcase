@@ -1,21 +1,21 @@
 # Conceptual Pull Flow
 
-This document describes the outbound flow at a high level. It is part of a sanitized public showcase and intentionally excludes implementation-specific details such as source code, API routes, DTOs, mappings, templates, profiles, private infrastructure details and partner-specific information.
+This document describes the outbound flow in high-level terms. Details are kept generic; see the publication boundary.
 
 ## Purpose
 
-The pull flow represents how a generic consumer application can request selected synthetic clinical context through an integration boundary.
+The pull flow shows how a generic consumer application can request selected synthetic clinical context through an integration boundary.
 
-The goal of the flow is to show how clinical context can be retrieved from a simulated EHR environment without tightly coupling the consumer application to the internal structure of that environment.
+The goal is to show retrieval from a simulated EHR environment without tightly coupling the consumer to internal structure.
 
 ## Flow overview
 
-At a conceptual level, the flow consists of four steps:
+In this showcase, the flow has four steps:
 
 1. A generic consumer application requests selected synthetic clinical context.
 2. The request is handled through the integration boundary.
 3. The integration boundary retrieves and prepares the relevant context from the simulated EHR environment.
-4. The selected context is returned to the consumer in a standards-oriented form.
+4. The selected context is returned to the consumer in a standards-based form.
 
 ```mermaid
 sequenceDiagram
@@ -32,24 +32,24 @@ sequenceDiagram
 
 ## Role of the consumer application
 
-The consumer application represents a system that needs selected synthetic clinical context to support its own workflow.
+The consumer application represents a system that needs selected synthetic clinical context.
 
-In this showcase, the consumer is kept generic. It does not need direct knowledge of how the simulated EHR environment stores, structures or retrieves information.
+In this showcase, the consumer stays generic and does not need direct knowledge of how the simulated EHR environment stores or retrieves information.
 
 ## Role of the integration boundary
 
 The integration boundary keeps retrieval logic separate from the consumer application.
 
-Its role is to receive the request, coordinate retrieval from the simulated EHR environment, and prepare the selected context for standards-oriented exchange. This helps avoid direct dependency between the consumer and the internal representation used by the simulated EHR environment.
+Its role is to receive the request, coordinate retrieval from the simulated EHR environment, and prepare selected context for standards-based exchange. This avoids direct dependency between the consumer and internal representation.
 
 ## Role of the simulated EHR environment
 
 The simulated EHR environment represents the source of synthetic clinical context in the pull flow.
 
-Using a simulated environment makes it possible to explore retrieval behavior without using real patient data or depending on operational healthcare systems.
+Using a simulated environment supports retrieval exploration without real patient data or operational healthcare systems.
 
 ## Why this flow matters
 
-The pull flow shows how a boundary can support controlled retrieval without coupling the consumer to the internal structure of the simulated EHR environment.
+The pull flow shows how a boundary can support controlled retrieval without coupling the consumer to internal EHR structure.
 
-Keeping retrieval and preparation in one layer makes the outbound path easier to understand and helps the consumer remain independent.
+Keeping retrieval and preparation in one layer keeps the outbound path clear and helps the consumer remain independent.
